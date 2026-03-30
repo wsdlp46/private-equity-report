@@ -1,0 +1,21 @@
+# Output files
+output/
+*.docx
+
+# Temporary data files
+financial_data*.json
+analysis_content*.json
+company_info*.json
+deepseek_prompt*.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak*
